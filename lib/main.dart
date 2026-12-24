@@ -7,7 +7,7 @@ import 'app_theme.dart';
 import 'core/crypto/secp256k1/provider_secp256k1.dart';
 import 'core/i18n/app_strings.dart';
 import 'core/storage/secure_vault.dart';
-import 'features/home/home_screen.dart';
+import 'features/home/wallet_shell.dart';
 import 'features/onboarding/onboarding_screen.dart';
 import 'features/onboarding/wallet_controller.dart';
 import 'features/unlock/pin_gate.dart';
@@ -93,7 +93,7 @@ class _ArtaAppState extends State<ArtaApp> {
 
   Widget _home(AppStrings? strings) {
     if (_wallet != null) {
-      return HomeScreen(
+      return WalletShell(
         controller: _controller,
         state: _wallet!,
         t: (k) => strings?[k] ?? k,

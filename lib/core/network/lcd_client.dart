@@ -139,6 +139,23 @@ class LcdClient {
     return BroadcastResult(txResponse['txhash'] as String);
   }
 
+  /// Recent transactions sent by [address] (transfer.sender events).
+  Future<List<Map<String, dynamic>>> getTxsBySender(String address,
+      {int limit = 10}) async {
+    final enc = Uri.encodeQueryComponent(address);
+    final d = await _jget(
+        "/cosmos/tx/v1beta1/txs?events=transfer.sender='$enc'&order_by=2&pagination.limit=$limit");
+    final out = <Map<String, dynamic>>[];
+    for (final t in (d['tx_responses'] as List? ?? const [])) {
+      out.add({
+        'txhash': t['txhash'],
+        'height': t['height'],
+        'code': int.tryParse((t['code']?.toString()) ?? '0') ?? 0,
+      });
+    }
+    return out;
+  }
+
   Future<TxConfirmation?> getTx(String txHash) async {
     final r = await _http.get(_u('/cosmos/tx/v1beta1/txs/$txHash'));
     if (r.statusCode == 404) return null;
