@@ -1,10 +1,25 @@
 {
   "appTitle": "Arta Quantum Wallet",
+  "welcomeTitle": "Arta Quantum Wallet",
+  "welcomeSubtitle": "Your keys never leave this device.",
+  "createWallet": "Create wallet (24 words)",
+  "writeWords": "Write these words on paper — they are your ONLY password",
+  "wroteDown": "I wrote them down",
+  "continueBtn": "Continue",
+  "restore": "Restore",
+  "restoreHint": "24 words, or a base64 private key",
+  "unlockBtn": "Unlock",
+  "setPin": "Set a PIN",
+  "confirmPin": "Confirm PIN",
+  "pinMismatch": "PINs do not match",
+  "wrongPin": "Wrong PIN",
+  "useBiometrics": "Use biometrics",
+  "forgetKey": "Forget key on this device",
+  "invalidInput": "Invalid words or key",
+  "showKey": "Show my key",
   "getFreeCoins": "Get free coins",
   "available": "Available",
   "earning": "Earning",
   "earned": "Earned",
-  "sendToFriend": "Send to friend",
-  "writeWords": "Write these words on paper — they are your ONLY password",
-  "wroteDown": "I wrote them down"
+  "sendToFriend": "Send to friend"
 }

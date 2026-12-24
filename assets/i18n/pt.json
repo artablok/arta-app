@@ -1,10 +1,25 @@
 {
   "appTitle": "Carteira Arta Quantum",
+  "welcomeTitle": "Carteira Arta Quantum",
+  "welcomeSubtitle": "Suas chaves não saem deste dispositivo.",
+  "createWallet": "Criar carteira (24 palavras)",
+  "writeWords": "Escreva estas palavras no papel — são a sua ÚNICA senha",
+  "wroteDown": "Eu as anotei",
+  "continueBtn": "Continuar",
+  "restore": "Restaurar",
+  "restoreHint": "24 palavras ou chave base64",
+  "unlockBtn": "Desbloquear",
+  "setPin": "Definir PIN",
+  "confirmPin": "Confirmar PIN",
+  "pinMismatch": "Os PINs não coincidem",
+  "wrongPin": "PIN incorreto",
+  "useBiometrics": "Usar biometria",
+  "forgetKey": "Esquecer chave neste dispositivo",
+  "invalidInput": "Palavras ou chave inválidas",
+  "showKey": "Mostrar minha chave",
   "getFreeCoins": "Obter moedas grátis",
   "available": "Disponível",
   "earning": "Rendendo",
   "earned": "Ganho",
-  "sendToFriend": "Enviar a um amigo",
-  "writeWords": "Escreva estas palavras no papel — são a sua ÚNICA senha",
-  "wroteDown": "Eu as anotei"
+  "sendToFriend": "Enviar a um amigo"
 }

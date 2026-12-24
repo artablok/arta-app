@@ -1,10 +1,25 @@
 {
   "appTitle": "محفظة Arta Quantum",
+  "welcomeTitle": "محفظة Arta Quantum",
+  "welcomeSubtitle": "مفاتيحك لا تغادر هذا الجهاز.",
+  "createWallet": "إنشاء محفظة (24 كلمة)",
+  "writeWords": "اكتب هذه الكلمات على ورقة — إنها كلمة المرور الوحيدة",
+  "wroteDown": "كتبتها",
+  "continueBtn": "متابعة",
+  "restore": "استعادة",
+  "restoreHint": "24 كلمة أو مفتاح base64",
+  "unlockBtn": "فتح",
+  "setPin": "عيّن رمز PIN",
+  "confirmPin": "أكد رمز PIN",
+  "pinMismatch": "رمزا PIN غير متطابقين",
+  "wrongPin": "رمز PIN خاطئ",
+  "useBiometrics": "استخدام القياسات الحيوية",
+  "forgetKey": "نسيان المفتاح على هذا الجهاز",
+  "invalidInput": "كلمات أو مفتاح غير صالح",
+  "showKey": "إظهار مفتاحي",
   "getFreeCoins": "احصل على عملات مجانية",
   "available": "متاح",
   "earning": "يكسب",
   "earned": "مكتسب",
-  "sendToFriend": "إرسال إلى صديق",
-  "writeWords": "اكتب هذه الكلمات على ورقة — إنها كلمة المرور الوحيدة",
-  "wroteDown": "كتبتها"
+  "sendToFriend": "إرسال إلى صديق"
 }

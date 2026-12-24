@@ -1,10 +1,25 @@
 {
   "appTitle": "Portefeuille Arta Quantum",
+  "welcomeTitle": "Portefeuille Arta Quantum",
+  "welcomeSubtitle": "Vos clés ne quittent jamais cet appareil.",
+  "createWallet": "Créer un portefeuille (24 mots)",
+  "writeWords": "Écrivez ces mots sur papier — c'est votre SEUL mot de passe",
+  "wroteDown": "Je les ai notés",
+  "continueBtn": "Continuer",
+  "restore": "Restaurer",
+  "restoreHint": "24 mots ou clé base64",
+  "unlockBtn": "Déverrouiller",
+  "setPin": "Définir le PIN",
+  "confirmPin": "Confirmer le PIN",
+  "pinMismatch": "Les PIN ne correspondent pas",
+  "wrongPin": "PIN incorrect",
+  "useBiometrics": "Utiliser la biométrie",
+  "forgetKey": "Oublier la clé sur cet appareil",
+  "invalidInput": "Mots ou clé invalides",
+  "showKey": "Afficher ma clé",
   "getFreeCoins": "Obtenir des pièces",
   "available": "Disponible",
   "earning": "En gains",
   "earned": "Gagné",
-  "sendToFriend": "Envoyer à un ami",
-  "writeWords": "Écrivez ces mots sur papier — c'est votre SEUL mot de passe",
-  "wroteDown": "Je les ai notés"
+  "sendToFriend": "Envoyer à un ami"
 }

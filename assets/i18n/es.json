@@ -1,10 +1,25 @@
 {
   "appTitle": "Billetera Arta Quantum",
+  "welcomeTitle": "Billetera Arta Quantum",
+  "welcomeSubtitle": "Tus claves no salen de este dispositivo.",
+  "createWallet": "Crear billetera (24 palabras)",
+  "writeWords": "Escribe estas palabras en papel — son tu ÚNICA contraseña",
+  "wroteDown": "Las escribí",
+  "continueBtn": "Continuar",
+  "restore": "Restaurar",
+  "restoreHint": "24 palabras o clave base64",
+  "unlockBtn": "Desbloquear",
+  "setPin": "Establecer PIN",
+  "confirmPin": "Confirmar PIN",
+  "pinMismatch": "Los PIN no coinciden",
+  "wrongPin": "PIN incorrecto",
+  "useBiometrics": "Usar biometría",
+  "forgetKey": "Olvidar clave en este dispositivo",
+  "invalidInput": "Palabras o clave no válidas",
+  "showKey": "Mostrar mi clave",
   "getFreeCoins": "Obtener monedas gratis",
   "available": "Disponible",
   "earning": "Ganando",
   "earned": "Ganado",
-  "sendToFriend": "Enviar a un amigo",
-  "writeWords": "Escribe estas palabras en papel — son tu ÚNICA contraseña",
-  "wroteDown": "Las escribí"
+  "sendToFriend": "Enviar a un amigo"
 }

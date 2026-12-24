@@ -1,10 +1,25 @@
 {
   "appTitle": "Arta Quantum Кошелёк",
+  "welcomeTitle": "Кошелёк Arta Quantum",
+  "welcomeSubtitle": "Ключи не покидают это устройство.",
+  "createWallet": "Создать кошелёк (24 слова)",
+  "writeWords": "Запишите эти слова на бумаге — они ваш ЕДИНСТВЕННЫЙ пароль",
+  "wroteDown": "Я записал их",
+  "continueBtn": "Продолжить",
+  "restore": "Восстановление",
+  "restoreHint": "24 слова или base64-ключ",
+  "unlockBtn": "Разблокировать",
+  "setPin": "Задайте PIN",
+  "confirmPin": "Подтвердите PIN",
+  "pinMismatch": "PIN не совпадает",
+  "wrongPin": "Неверный PIN",
+  "useBiometrics": "Использовать биометрию",
+  "forgetKey": "Забыть ключ на этом устройстве",
+  "invalidInput": "Неверные слова или ключ",
+  "showKey": "Показать мой ключ",
   "getFreeCoins": "Получить монеты",
   "available": "Доступно",
   "earning": "Зарабатывает",
   "earned": "Заработано",
-  "sendToFriend": "Отправить другу",
-  "writeWords": "Запишите эти слова на бумаге — они ваш ЕДИНСТВЕННЫЙ пароль",
-  "wroteDown": "Я записал их"
+  "sendToFriend": "Отправить другу"
 }
