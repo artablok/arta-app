@@ -1,10 +1,25 @@
 {
   "appTitle": "Arta Quantum वॉलेट",
+  "welcomeTitle": "Arta Quantum वॉलेट",
+  "welcomeSubtitle": "आपकी कुंजियाँ इस डिवाइस को नहीं छोड़तीं।",
+  "createWallet": "वॉलेट बनाएँ (24 शब्द)",
+  "writeWords": "इन शब्दों को कागज़ पर लिखें — यही आपका एकमात्र पासवर्ड है",
+  "wroteDown": "मैंने लिख लिया",
+  "continueBtn": "जारी रखें",
+  "restore": "पुनर्स्थापित करें",
+  "restoreHint": "24 शब्द या base64 कुंजी",
+  "unlockBtn": "अनलॉक करें",
+  "setPin": "PIN सेट करें",
+  "confirmPin": "PIN की पुष्टि करें",
+  "pinMismatch": "PIN मेल नहीं खाते",
+  "wrongPin": "गलत PIN",
+  "useBiometrics": "बायोमेट्रिक्स का उपयोग करें",
+  "forgetKey": "इस डिवाइस पर कुंजी भूलें",
+  "invalidInput": "अमान्य शब्द या कुंजी",
+  "showKey": "मेरी कुंजी दिखाएँ",
   "getFreeCoins": "मुफ़्त सिक्के पाएँ",
   "available": "उपलब्ध",
   "earning": "कमाई हो रही",
   "earned": "कमाया गया",
-  "sendToFriend": "दोस्त को भेजें",
-  "writeWords": "इन शब्दों को कागज़ पर लिखें — यही आपका एकमात्र पासवर्ड है",
-  "wroteDown": "मैंने लिख लिया"
+  "sendToFriend": "दोस्त को भेजें"
 }

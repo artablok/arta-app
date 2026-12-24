@@ -1,10 +1,25 @@
 {
   "appTitle": "Arta Quantum 钱包",
+  "welcomeTitle": "Arta Quantum 钱包",
+  "welcomeSubtitle": "你的密钥不会离开此设备。",
+  "createWallet": "创建钱包（24个单词）",
+  "writeWords": "把这些单词写在纸上——它是你唯一的密码",
+  "wroteDown": "我已经抄下来了",
+  "continueBtn": "继续",
+  "restore": "恢复",
+  "restoreHint": "24个单词或 base64 私钥",
+  "unlockBtn": "解锁",
+  "setPin": "设置 PIN",
+  "confirmPin": "确认 PIN",
+  "pinMismatch": "PIN 不一致",
+  "wrongPin": "PIN 错误",
+  "useBiometrics": "使用生物识别",
+  "forgetKey": "在此设备上删除密钥",
+  "invalidInput": "单词或密钥无效",
+  "showKey": "显示我的密钥",
   "getFreeCoins": "领取免费代币",
   "available": "可用",
   "earning": "收益中",
   "earned": "已收益",
-  "sendToFriend": "发送给朋友",
-  "writeWords": "把这些词写在纸上——它是你唯一的密码",
-  "wroteDown": "我已经抄下来了"
+  "sendToFriend": "发送给朋友"
 }

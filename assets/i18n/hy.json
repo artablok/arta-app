@@ -1,10 +1,25 @@
 {
   "appTitle": "Arta Quantum Wallet",
+  "welcomeTitle": "Arta Quantum դրամապանակ",
+  "welcomeSubtitle": "Ձեր բանալիները չեն լքում այս սարքը։",
+  "createWallet": "Ստեղծել դրամապանակ (24 բառ)",
+  "writeWords": "Գրեք այս բառերը թղթի վրա — դրանք ձեր ՄԻԱԿ գաղտնաբառն են",
+  "wroteDown": "Ես գրեցի դրանք",
+  "continueBtn": "Շարունակել",
+  "restore": "Վերականգնում",
+  "restoreHint": "24 բառ կամ base64 բանալի",
+  "unlockBtn": "Բացել",
+  "setPin": "Սահմանեք PIN",
+  "confirmPin": "Հաստատեք PIN",
+  "pinMismatch": "PIN-ը չի համընկնում",
+  "wrongPin": "Սխալ PIN",
+  "useBiometrics": "Օգտագործել կենսաչափում",
+  "forgetKey": "Մոռանալ բանալին այս սարքում",
+  "invalidInput": "Սխալ բառեր կամ բանալի",
+  "showKey": "Ցույց տալ իմ բանալին",
   "getFreeCoins": "Ստանալ մետաղադրամներ",
   "available": "Հասանելի է",
   "earning": "Շահում է",
   "earned": "Շահված",
-  "sendToFriend": "Ուղարկել ընկերոջը",
-  "writeWords": "Գրեք այս բառերը թղթի վրա — դրանք ձեր ՄԻԱԿ գաղտնաբառն են",
-  "wroteDown": "Ես գրեցի դրանք"
+  "sendToFriend": "Ուղարկել ընկերոջը"
 }
